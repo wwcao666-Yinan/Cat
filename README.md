@@ -1,1 +1,1 @@
-# Cat
+# Cat is my favorite creature.
